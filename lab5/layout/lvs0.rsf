@@ -10,8 +10,8 @@
 ;----------------------------------------------------------------------------
 
 avParameters(
-  ?inputLayout ( "df2" "lab5_dff" )
-  ?cellName "tspc_dff"
+  ?inputLayout ( "df2" "stdcell_anmol" )
+  ?cellName "dyn_nand_3x8"
   ?viewName "layout"
   ?runName "lvs0"
   ?workingDirectory "./vd/lab5/layout"

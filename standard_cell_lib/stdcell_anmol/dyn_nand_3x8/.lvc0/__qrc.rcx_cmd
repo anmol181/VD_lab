@@ -1,0 +1,49 @@
+avParameters(
+	?cellName "dyn_nand_3x8"
+	?viewName "layout"
+	?inputLayout ( "DFII" "stdcell_anmol" )
+	?cdslib "/home/u24ev052/cds.lib"
+	?runName "lvs0"
+	?workingDirectory "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8"
+	?techRuleSet ( "default" )
+	?techLib "/tools/cadence/FOUNDRY/analog/180nm/assura_tech.lib"
+	?technology "gpdk180"
+
+)
+rcxParameters(
+	?capCouplingFactor 1.0
+	?capGround "gnd"
+	?arrayViasSpacing "auto"
+	?macroCellsType "default"
+	?maxFractureLength "infinite"
+	?fractureLengthUnits "MICRONS"
+	?maxMergedViaSize "auto"
+	?netNameSpace "layout"
+	?mergeParallelR nil
+	?minR 0.001
+	?lvsSource "assura"
+	?capacitor "pcapacitor"
+	?capPropName "c"
+	?checkCellView t
+	?capModels "no"
+	?parasiticCapModels "no"
+	?parasiticResModels "comment"
+	?parasiticResWidth t
+	?resModels "no"
+	?resistor "presistor"
+	?resPropName "r"
+	?outputFormat "dfii"
+	?lvsExtractedCellView nil
+	?extractedView "av_extracted"
+	?runName "lvc0"
+	?tempdir "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvc0/rcx_temp"
+	?rcxSetupDir ( "/tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF" )
+	?temperature ( 25.0 )
+	?type "full"
+	?extract "both"
+	?capExtractMode "decoupled"
+
+)
+(avRCX)
+
+

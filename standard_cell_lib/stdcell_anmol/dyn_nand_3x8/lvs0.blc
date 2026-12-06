@@ -1,0 +1,4 @@
+"pmos(MOS)" "pmos(MOS)"
+"nmos(MOS)" "nmos(MOS)"
+"dyn_nand_3x8 layout stdcell_anmol" "dyn_nand_3x8 schematic stdcell_anmol" "nmos(MOS)" "pmos(MOS)"
+Devices filtered from layout

@@ -9,8 +9,8 @@
 avSimName = "auLvs"
 avDisableWildcardPG = nil
 avVerilogBusMapIEEE = t
-avLibName  = "lab5_dff"
-avCellName = "tspc_dff"
+avLibName  = "stdcell_anmol"
+avCellName = "dyn_nand_3x8"
 avViewName = "schematic"
 avViewList = "auLvs schematic symbol"
 avStopList = "auLvs"
