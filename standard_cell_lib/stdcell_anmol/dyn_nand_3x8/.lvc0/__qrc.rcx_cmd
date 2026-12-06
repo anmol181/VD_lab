@@ -3,7 +3,7 @@ avParameters(
 	?viewName "layout"
 	?inputLayout ( "DFII" "stdcell_anmol" )
 	?cdslib "/home/u24ev052/cds.lib"
-	?runName "lvs0"
+	?runName "lvs_inv"
 	?workingDirectory "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8"
 	?techRuleSet ( "default" )
 	?techLib "/tools/cadence/FOUNDRY/analog/180nm/assura_tech.lib"

@@ -14,15 +14,7 @@ avParameters(
   ?cellName "dyn_nand_3x8"
   ?viewName "layout"
   ?runName "drc0"
-  ?workingDirectory "./vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8"
-  ?technology "gpdk180"
-  ?techLib "/tools/cadence/FOUNDRY/analog/180nm/assura_tech.lib"
+  ?workingDirectory "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8"
+  ?rulesFile "/tools/cadence/FOUNDRY/analog/180nm/libs.oa22/gpdk180/divaDRC.rul"
   ?avrpt t
-  ?dbuPerUU 2000.0
-  ?flagNon45 t
-  ?flagOffGrid (0.005 1.0)
-  ?joinPins top
-  ?overwrite t
-  ?textPriOnly nil
-  ?userUnits "micron"
 )

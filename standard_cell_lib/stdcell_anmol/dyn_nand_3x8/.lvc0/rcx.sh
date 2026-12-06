@@ -1,5 +1,5 @@
 #!/bin/ksh
-# This script was generated Sat Dec  5 09:45:23 2026 by:
+# This script was generated Sun Dec  6 10:37:56 2026 by:
 #
 # Program: /tools/cadence/QUANTUS212/tools/extraction/bin/64bit//RCXspice
 # Version: 21.2.2-p045
@@ -7,10 +7,10 @@
 #
 #/tools/cadence/QUANTUS212/tools/extraction/bin/64bit//RCXspice -techdir \
 #	/tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -newlvs \
-#	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvs0.xcn \
+#	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvs_inv.xcn \
 #	-assura_run_dir \
 #	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8 \
-#	-assura_run_name lvs0 -rcxdir \
+#	-assura_run_name lvs_inv -rcxdir \
 #	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvc0 \
 #	-xy_coordinates c,r -type full -temperature 25.0 -tempdir \
 #	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvc0/rcx_temp \
@@ -36,7 +36,7 @@ set -v
 ##AGDS_TEXT_LAYERS=
 ##ARRAY_VIAS_SPACING=
 ##ASSURA_RUN_DIR=/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8
-##ASSURA_RUN_NAME=lvs0
+##ASSURA_RUN_NAME=lvs_inv
 ##BLACK_BOX_CELLS=/dev/null
 ##BREAK_WIDTH=
 ##CAP_COUPLING_FACTOR=1.0
@@ -167,7 +167,7 @@ ENDCAT
 QRC=Y
 export QRC
 cat <<ENDCAT> topcellxcn.info
-/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvs0.xcn
+/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvs_inv.xcn
 ENDCAT
 
 #==========================================================#
@@ -176,9 +176,9 @@ ENDCAT
 
 GOALIE2DIR=/tools/cadence/QUANTUS212/tools/extraction/bin
 export GOALIE2DIR
-vdbToRcx /home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8 lvs0 \
-	-unit meters -- -V1 -H satfile -r \
-	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvs0.xcn \
+vdbToRcx /home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8 \
+	lvs_inv -unit meters -- -V1 -H satfile -r \
+	/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/lvs_inv.xcn \
 	-df2 -xgl
 GOALIE2DIR=/tools/cadence/QUANTUS212/tools/extraction/bin/64bit/
 export GOALIE2DIR

@@ -15,3 +15,4 @@ DEFINE nora "./lab4_2/library/nora"
 DEFINE lab5_dff "./lab5/library/lab5_dff"
 DEFINE sram_6t "./lab9/library/sram_6t"
 DEFINE stdcell_anmol /home/u24ev052/vd/standard_cell_lib/stdcell_anmol
+DEFINE avTech /tools/cadence/ASSURA41/tools.lnx86/assura/etc/avtech/avTech

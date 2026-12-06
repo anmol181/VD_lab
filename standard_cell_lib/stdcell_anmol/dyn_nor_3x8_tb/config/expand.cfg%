@@ -1,0 +1,22 @@
+//Revision 6
+//NOTE
+// Default template for spectre
+// Note:
+//      Please remember to replace Top Cell Library, Cell, and View
+//      fields with the actual names used by your design.
+//END_NOTE
+
+config dyn_nor_3x8_tb;
+design stdcell_anmol.dyn_nor_3x8_tb:schematic;
+liblist myLib;
+
+viewlist spectre, cmos_sch, \cmos.sch , schematic, veriloga, ahdl, pspice, dspf;
+stoplist spectre;
+
+
+cell decoder.dyn_nor_3x8 binding :schematic;
+
+cell stdcell_anmol.dyn_nor_3x8 binding :schematic;
+
+
+endconfig

@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("stdcell_anmol" "dyn_nand_3x8_tb" "config" "ams")
+descriptionText = "None"

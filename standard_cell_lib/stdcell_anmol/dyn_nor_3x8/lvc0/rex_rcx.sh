@@ -1,11 +1,11 @@
 set -e
 set -x
 
-rex -dp_comm_string 1,vlsilab-client60.eced.svnit.ac.in,34921 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaLTlOgS np_rM1term::mt1_cut - rVia1,1,x rPSDcont,1,t rPOLYcont,1,T rNSDcont,1,t - L2T0,1,I
+rex -dp_comm_string 1,server3.eced.svnit.ac.in,34175 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaY9Pm7u np_rM1term::mt1_cut - rVia1,1,x rPSDcont,1,t rPOLYcont,1,T rNSDcont,1,t - L2T0,1,I
 
-rex -dp_comm_string 2,vlsilab-client60.eced.svnit.ac.in,34921 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaIHmlhm np_rPOLYterm::poly_cut - PMOS_MOS_27_mgvia,1,z NMOS_MOS_21_mgvia,1,z rPOLYcont,1,x
+rex -dp_comm_string 2,server3.eced.svnit.ac.in,34175 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexa3GmXdW np_rPOLYterm::poly_cut - PMOS_MOS_27_mgvia,1,z NMOS_MOS_21_mgvia,1,z rPOLYcont,1,x
 
-rex -dp_comm_string 3,vlsilab-client60.eced.svnit.ac.in,34921 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexaCayj38 np_rM2term::mt2_cut - rVia1,1,T - L1T0,1,I
+rex -dp_comm_string 3,server3.eced.svnit.ac.in,34175 -V -m -pd -I# -tech /tools/cadence/FOUNDRY/analog/180nm/pv/assura/rcx_RF -map p2elayermapfile -N NET -e2 -Ply np_rPOLYterm -rP res.mod -mp mprexapTE70E np_rM2term::mt2_cut - rVia1,1,T - L1T0,1,I
 
-rexmerge -V -N NET -n mprexaIHmlhm,mprexaLTlOgS,mprexaCayj38 -b np_rPOLYterm::Rnp_rPOLYterm.dev2,np_rM1term::Rnp_rM1term.dev2,np_rM2term::Rnp_rM2term.dev2 -l ,L2T0,L1T0 np_rPOLYterm.res,np_rM1term.res,np_rM2term.res
+rexmerge -V -N NET -n mprexa3GmXdW,mprexaY9Pm7u,mprexapTE70E -b np_rPOLYterm::Rnp_rPOLYterm.dev2,np_rM1term::Rnp_rM1term.dev2,np_rM2term::Rnp_rM2term.dev2 -l ,L2T0,L1T0 np_rPOLYterm.res,np_rM1term.res,np_rM2term.res
 

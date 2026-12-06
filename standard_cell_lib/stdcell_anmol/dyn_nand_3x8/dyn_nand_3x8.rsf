@@ -1,0 +1,19 @@
+;----------------------------------------------------------------------------
+; @(#)$CDS: assura version av4.1:Production:dfII20.1-64b:ICADVM20.1-64b.500.25 11/04/22 00:04 (sjfhw885) $
+; sub-version 4.1_USR6_EHF13
+;----------------------------------------------------------------------------
+
+
+;----------------------------------------------------------------------------
+; avParameter Section
+; Created by the Assura UI
+;----------------------------------------------------------------------------
+
+avParameters(
+  ?inputLayout ( "df2" "stdcell_anmol" )
+  ?cellName "dyn_nand_3x8"
+  ?viewName "layout"
+  ?workingDirectory "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8"
+  ?rulesFile "/tools/cadence/FOUNDRY/analog/180nm/libs.oa22/gpdk180/divaDRC.rul"
+  ?avrpt t
+)

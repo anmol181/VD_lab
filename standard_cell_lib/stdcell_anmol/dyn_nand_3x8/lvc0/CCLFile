@@ -23,7 +23,7 @@ input_db -type assura \
 	 -directory_name "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8" \
 	 -format "DFII" \
 	 -library_definitions_file "/home/u24ev052/cds.lib" \
-	 -run_name "lvs0"
+	 -run_name "lvs_inv"
 log_file \
 	 -file_name "/home/u24ev052/vd/standard_cell_lib/stdcell_anmol/dyn_nand_3x8/qrc.lvc0.log"
 output_db -type extracted_view \

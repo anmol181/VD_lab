@@ -1,0 +1,24 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'dyn_nand_3x8 layout stdcell_anmol':
+  info: Assign pin label "i0b" at (-1.2000, 5.8000) to layer `M2term'.
+  info: Assign pin label "i0" at (-1.2000, 6.8000) to layer `M2term'.
+  info: Assign pin label "i1b" at (-1.2000, 10.8000) to layer `M2term'.
+  info: Assign pin label "i1" at (-1.2000, 11.8000) to layer `M2term'.
+  info: Assign pin label "i2b" at (-1.2000, 15.8000) to layer `M2term'.
+  info: Assign pin label "i2" at (-1.2000, 16.8000) to layer `M2term'.
+  info: Assign pin label "clk" at (-2.2000, 20.8000) to layer `M2term'.
+  info: Assign pin label "gnd!" at (-2.2000, 0.0000) to layer `M1term'.
+  info: Assign pin label "op0" at (0.4800, 21.4000) to layer `M1term'.
+  info: Assign pin label "vdd!" at (-2.2000, 25.8000) to layer `M1term'.
+  info: Assign pin label "op1" at (6.2800, 21.4000) to layer `M1term'.
+  info: Assign pin label "op2" at (12.0800, 21.4000) to layer `M1term'.
+  info: Assign pin label "op3" at (17.8800, 21.4000) to layer `M1term'.
+  info: Assign pin label "op4" at (23.6800, 21.4000) to layer `M1term'.
+  info: Assign pin label "op5" at (29.4800, 21.4000) to layer `M1term'.
+  info: Assign pin label "op6" at (35.2800, 21.4000) to layer `M1term'.
+  info: Assign pin label "op7" at (41.0800, 21.4000) to layer `M1term'.
+
+***** End of Label Report *****
+
